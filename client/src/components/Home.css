@@ -1,0 +1,114 @@
+/* Home.css */
+
+.slide {
+  height: 450px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+/* image 1 */
+.slide1 {
+  background-image: url("https://opencart.webdigify.com/OPC04/OPC107_craftic/image/cache/catalog/demo/theme/slider-01-1903x650.jpg");
+}
+
+/* image 2 */
+.slide2 {
+  background-image: url("https://opencart.webdigify.com/OPC04/OPC107_craftic/image/cache/catalog/demo/theme/slider-02-1903x650.jpg");
+}
+
+/* text */
+.overlay {
+  position: absolute;
+  top: 50%;
+  left: 12%;
+  transform: translateY(-50%);
+  width: 38%;
+  color: black;
+}
+
+.small-title {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.overlay h1 {
+  font-size: 75px;
+  font-weight: bold;
+  line-height: 1.1;
+  margin-bottom: 30px;
+}
+
+/* button */
+.overlay button {
+  background:#9b8369;
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  font-size: 22px;
+  border-radius: 6px;
+  transition: 0.1s;
+}
+
+.overlay button:hover {
+  background: #c89967;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color:#9b8369;
+  border-radius: 50%;
+  padding: 12px;   
+  width: 18px;
+  height: 18px;
+  background-size: 55%;
+}
+
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 5%;
+}
+
+
+
+
+/* CategoryCarousel.css */
+
+.category-section {
+  padding: 60px;
+  background: #f6f4f1;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.card-box {
+  width: 24%;
+}
+
+.card-box img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.card-box h3 {
+  margin-top: 20px;
+  font-size: 25px;
+  font-weight: 400;
+  color: #111;
+}
+
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: #9b8369;
+  border-radius: 50%;
+  padding: 20px;
+  background-size: 50%;
+}
